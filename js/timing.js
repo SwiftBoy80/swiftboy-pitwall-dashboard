@@ -12,9 +12,18 @@ async function loadTiming(sessionKey) {
                 `/position?session_key=${sessionKey}`
             );
 
-        if (!positions.length) {
-            return;
-        }
+if (!positions.length) {
+
+    body.innerHTML = `
+        <tr>
+            <td colspan="4">
+                No timing data available
+            </td>
+        </tr>
+    `;
+
+    return;
+}
 
         body.innerHTML = "";
 
