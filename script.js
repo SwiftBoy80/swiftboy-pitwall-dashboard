@@ -68,8 +68,44 @@ async function loadSessionData() {
 
         // Pak meest recente sessie
 
-        const latestSession =
-            sessions[sessions.length - 1];
+const now = new Date();
+
+let activeSession =
+    sessions.find(session => {
+
+        const start =
+            new Date(session.date_start);
+
+        const end =
+            new Date(session.date_end);
+
+        return now >= start &&
+               now <= end;
+
+    });
+
+if (!activeSession) {
+
+    activeSession =
+        sessions[sessions.length - 1];
+}
+
+currentSession = activeSession;
+
+renderSession(activeSession);
+
+await loadDrivers(
+    activeSession.session_key
+);
+
+await loadTiming(
+    activeSession.session_key
+);
+
+await loadRaceControl(
+    activeSession.session_key
+);
+
 
 currentSession = latestSession;
 
