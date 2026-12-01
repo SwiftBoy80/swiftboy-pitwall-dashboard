@@ -15,7 +15,7 @@ document.addEventListener("DOMContentLoaded", async () => {
 
     setInterval(async () => {
         await loadSessionData();
-    }, 60000);
+    }, 300000);
 
     setInterval(updateCountdown, 1000);
 });
