@@ -73,9 +73,21 @@ async function loadSessionData() {
         const latestSession =
             sessions[sessions.length - 1];
 
-        currentSession = latestSession;
+currentSession = latestSession;
 
-        renderSession(latestSession);
+renderSession(latestSession);
+
+await loadDrivers(
+    latestSession.session_key
+);
+
+await loadTiming(
+    latestSession.session_key
+);
+
+await loadRaceControl(
+    latestSession.session_key
+);
 
     } catch (error) {
 
