@@ -92,6 +92,9 @@ if (!activeSession) {
 
 currentSession = activeSession;
 
+console.log("Session Key:", activeSession.session_key);
+console.log(activeSession);
+
 renderSession(activeSession);
 
 await loadDrivers(
