@@ -1,9 +1,7 @@
 /* ==========================================
-   PETROLVIBES PIT WALL
+   SWIFTBOY PIT WALL
    Dashboard V1
 ========================================== */
-
-const OPENF1_BASE = "https://api.openf1.org/v1";
 
 let currentSession = null;
 
