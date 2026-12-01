@@ -1,1 +1,115 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetrolVibes Pit Wall Dashboard</title>
 
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <div class="dashboard">
+
+        <!-- SESSION CENTER -->
+        <section id="session-center" class="card">
+
+            <div class="session-header">
+                <h1>PetrolVibes Pit Wall</h1>
+            </div>
+
+            <div class="session-grid">
+
+                <div class="info-box">
+                    <label>Event</label>
+                    <span id="event-name">Loading...</span>
+                </div>
+
+                <div class="info-box">
+                    <label>Circuit</label>
+                    <span id="circuit-name">Loading...</span>
+                </div>
+
+                <div class="info-box">
+                    <label>Country</label>
+                    <span id="country-name">Loading...</span>
+                </div>
+
+                <div class="info-box">
+                    <label>Session</label>
+                    <span id="session-name">Loading...</span>
+                </div>
+
+                <div class="info-box">
+                    <label>Local Time</label>
+                    <span id="local-clock">--:--:--</span>
+                </div>
+
+                <div class="info-box">
+                    <label>Countdown</label>
+                    <span id="countdown">Loading...</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-layout">
+
+            <!-- TIMING PANEL -->
+            <section id="timing-panel" class="card">
+                <div class="panel-header">
+                    <h2>Live Timing</h2>
+                </div>
+
+                <table id="timing-table">
+
+                    <thead>
+                        <tr>
+                            <th>P</th>
+                            <th>No.</th>
+                            <th>Driver</th>
+                            <th>Team</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="timing-body">
+
+                        <tr>
+                            <td colspan="4">
+                                Waiting for OpenF1 data...
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </section>
+
+            <!-- RACE CONTROL -->
+            <section id="race-control-panel" class="card">
+
+                <div class="panel-header">
+                    <h2>Race Control</h2>
+                </div>
+
+                <div id="race-control-feed">
+
+                    <div class="race-message">
+                        Waiting for Race Control messages...
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="./script.js"></script>
+
+</body>
+</html>
